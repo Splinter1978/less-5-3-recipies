@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/less-5-3-recipies/static/css/main.2538693d.css",
+    "main.js": "/less-5-3-recipies/static/js/main.a655850d.js",
+    "static/js/453.4a7f8682.chunk.js": "/less-5-3-recipies/static/js/453.4a7f8682.chunk.js",
+    "index.html": "/less-5-3-recipies/index.html",
+    "main.2538693d.css.map": "/less-5-3-recipies/static/css/main.2538693d.css.map",
+    "main.a655850d.js.map": "/less-5-3-recipies/static/js/main.a655850d.js.map",
+    "453.4a7f8682.chunk.js.map": "/less-5-3-recipies/static/js/453.4a7f8682.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2538693d.css",
+    "static/js/main.a655850d.js"
+  ]
+}
